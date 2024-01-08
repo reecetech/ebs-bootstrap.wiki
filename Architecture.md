@@ -2,5 +2,4 @@
 
 For some insight about the layer architecture implemented by `ebs-bootstrap`, refer to the annotated UML diagram below.
 
-
-![UML Diagram of ebs-bootstrap Architecture](assets/uml.drawio.svg)
+![UML Diagram of ebs-bootstrap Architecture](https://raw.githubusercontent.com/reecetech/ebs-bootstrap/main/assets/uml.drawio.svg)
