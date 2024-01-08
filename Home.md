@@ -3,5 +3,5 @@
 ![Screenshot of Configuration File and Output](https://raw.githubusercontent.com/reecetech/ebs-bootstrap/main/assets/ebs-bootstrap.png)
 
 **Table of Contents:**
-* [Architecture]()
-* [Configuration]()
+* [Architecture](https://github.com/reecetech/ebs-bootstrap/wiki/Architecture)
+* [Configuration](https://github.com/reecetech/ebs-bootstrap/wiki/Configuration)
