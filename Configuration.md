@@ -1,6 +1,9 @@
 # Mode
 
 ```
+# Required:      false
+# Default Value: "healthcheck"
+---
 defaults:
   mode: <mode>
 devices:
@@ -37,6 +40,8 @@ In `force` mode, `ebs-bootstrap` operates with full autonomy to make changes to 
 # Format
 
 ```
+# Required: true
+---
 devices:
   /dev/xvdf:
     fs: <filesystem>
@@ -51,6 +56,8 @@ This attribute defines the target file system for a block device. `ebs-bootstrap
 # Label
 
 ```
+# Required: false
+---
 devices:
   /dev/xvdf:
     label: <string>
@@ -73,6 +80,9 @@ devices:
 ## Resize File System
 
 ```
+# Required:      false
+# Default Value: false
+---
 defaults:
   resizeFs: <bool>
 devices:
@@ -89,6 +99,9 @@ This attribute indicates the need to resize a block device. In the absence of a 
 ## Resize Threshold
 
 ```
+# Required:      false
+# Default Value: 0
+---
 defaults:
   resizeThreshold: <float>
 devices:
@@ -107,6 +120,8 @@ This attribute dictates when to resize a block device, based on a specified perc
 ## Mount Point
 
 ```
+# Required: false
+---
 devices:
   /dev/xvdf:
     mountPoint: <string>
@@ -117,6 +132,9 @@ This attribute designates the mount point for a block device. Should the specifi
 ## Mount Options
 
 ```
+# Required:      false
+# Default Value: "defaults"
+---
 defaults:
   mountOptions: <string>
 devices:
@@ -133,6 +151,9 @@ This attribute defines the mount options to be used with any `mount` command exe
 ## Remount
 
 ```
+# Required:      false
+# Default Value: false
+---
 defaults:
   remount: <bool>
 devices:
@@ -149,6 +170,8 @@ This attribute determines if a block device should be consistently remounted to 
 ## User and Group
 
 ```
+# Required: false
+---
 devices:
   /dev/xvdf:
     user: <string | int>
@@ -160,6 +183,8 @@ This section specifies the ownership of the mount point, allowing users to defin
 ## Permissions
 
 ```
+# Required: false
+---
 devices:
   /dev/xvdf:
     permissions: <octal>
