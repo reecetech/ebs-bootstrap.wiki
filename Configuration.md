@@ -47,7 +47,7 @@ defaults:
   resizeFs: <bool>
 devices:
   /dev/xvdf:
-    resizeFs <bool>
+    resizeFs: <bool>
 ```
 
 ```
