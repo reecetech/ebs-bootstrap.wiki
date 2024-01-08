@@ -3,3 +3,4 @@
 **Table of Contents:**
 * [Configuration]()
 * [Modes]()
+* [Architecture]()
