@@ -94,7 +94,7 @@ devices:
 sudo ebs-bootstrap -resize-fs <bool>
 ```
 
-This attribute indicates the need to resize a block device. In the absence of a `resize-threshold` value, `ebs-bootstrap` will **always** attempt to resize the block device. Given that the resize commands for supported file systems are idempotent, this default behaviour is typically not problematic. For a smarter resizing process, it's advisable to pair this attribute with the `resize-threshold parameter, allowing for more nuanced control over when resizing occurs.
+This attribute indicates the need to resize a block device. In the absence of a `resize-threshold` value, `ebs-bootstrap` will **always** attempt to resize the block device. Given that the resize commands for supported file systems are idempotent, this default behaviour is typically not problematic. For a smarter resizing process, it's advisable to pair this attribute with the `resize-threshold` parameter, allowing for more nuanced control over when resizing occurs.
 
 ## Resize Threshold
 
