@@ -91,29 +91,10 @@ devices:
 ```
 
 ```
-sudo ebs-bootstrap -resize-fs <bool>
+sudo ebs-bootstrap -resize <bool>
 ```
 
-This attribute indicates the need to resize a block device. In the absence of a `resize-threshold` value, `ebs-bootstrap` will **always** attempt to resize the block device. Given that the resize commands for supported file systems are idempotent, this default behaviour is typically not problematic. For a smarter resizing process, it's advisable to pair this attribute with the `resize-threshold` parameter, allowing for more nuanced control over when resizing occurs.
-
-## Resize Threshold
-
-```
-# Required:      false
-# Default Value: 0
----
-defaults:
-  resizeThreshold: <float>
-devices:
-  /dev/xvdf:
-    resizeThreshold: <float>
-```
-
-```
-sudo ebs-bootstrap -resize-threshold <float>
-```
-
-This attribute dictates when to resize a block device, based on a specified percentage of used space. Setting this threshold at `100`% risks the device reaching full capacity without accounting for file system overhead, leading to potential operational issues. An optimal setting of around `99.999`% is recommended, as it triggers resizing just before full capacity, effectively managing space while accommodating file system overhead, particularly in larger block devices.
+This attribute indicates the need to resize the file system on a block device. When the file system is provisioned through `lvm`, the underlying physical volume and logical volume group will also be extended.
 
 # Mount
 
