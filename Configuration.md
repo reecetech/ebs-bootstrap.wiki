@@ -94,7 +94,7 @@ devices:
 sudo ebs-bootstrap -resize <bool>
 ```
 
-This attribute indicates the need to resize the file system on a block device. When the file system is provisioned through `lvm`, the underlying physical volume and logical volume group will also be extended.
+This attribute indicates the desire to resize a file system when there is a significant portion of unallocated space on a block device. If a user were to increase the size of an EBS volume, the file system also needs to be extended. When the file system is provisioned through `lvm` the underlying physical volume and logical volume group will also be expanded.
 
 # Mount
 
